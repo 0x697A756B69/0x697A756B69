@@ -19,7 +19,7 @@ I build to learn, in the service of people.
 ![C#](https://img.shields.io/badge/C%23-0d0d0d?style=flat-square)
 ![React](https://img.shields.io/badge/React-0d0d0d?style=flat-square&logo=react&logoColor=ededed)
 ![Next.js](https://img.shields.io/badge/Next.js-0d0d0d?style=flat-square&logo=nextdotjs&logoColor=ededed)
-![Rust](https://shields.io)
+![React](https://img.shields.io/badge/React-0d0d0d?style=flat-square&logo=react&logoColor=ededed)
 ![Lua](https://img.shields.io/badge/Lua-0d0d0d?style=flat-square&logo=lua&logoColor=ededed)
 
 <sub>tools</sub>
