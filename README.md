@@ -27,8 +27,8 @@ I build to learn, in the service of people.
 ![JetBrains](https://img.shields.io/badge/JetBrains-0d0d0d?style=flat-square&logo=jetbrains&logoColor=ededed)
 ![VSCodium](https://img.shields.io/badge/VSCodium-0d0d0d?style=flat-square&logo=vscodium&logoColor=ededed)
 ![Docker](https://img.shields.io/badge/Docker-0d0d0d?style=flat-square&logo=docker&logoColor=ededed)
-![Notion](https://img.shields.io/badge/Notion-0d0d0d?style=flat-square&logo=notion&logoColor=ededed)
 ![Obsidian](https://img.shields.io/badge/Obsidian-0d0d0d?style=flat-square&logo=obsidian&logoColor=ededed)
+![Claude](https://img.shields.io/badge/Claude-0d0d0d?style=flat-square&logo=claude&logoColor=ededed)
 
 <div align="center">
     <img src="./metrics.svg" alt="" width="530">
