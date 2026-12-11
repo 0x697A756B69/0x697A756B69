@@ -16,10 +16,10 @@ I build to learn, in the service of people.
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=ededed)
 ![Python](https://img.shields.io/badge/Python-0d0d0d?style=flat-square&logo=python&logoColor=ededed)
 ![C++](https://img.shields.io/badge/C%2B%2B-0d0d0d?style=flat-square&logo=cplusplus&logoColor=ededed)
-![C#](https://img.shields.io/badge/C%23-0d0d0d?style=flat-square)
+![C#](https://img.shields.io/badge/C%23-0d0d0d?style=flat-square&logo=dotnet&logoColor=ededed)
 ![React](https://img.shields.io/badge/React-0d0d0d?style=flat-square&logo=react&logoColor=ededed)
 ![Next.js](https://img.shields.io/badge/Next.js-0d0d0d?style=flat-square&logo=nextdotjs&logoColor=ededed)
-![React](https://img.shields.io/badge/React-0d0d0d?style=flat-square&logo=react&logoColor=ededed)
+![Rust](https://img.shields.io/badge/Rust-0d0d0d?style=flat-square&logo=rust&logoColor=ededed)
 ![Lua](https://img.shields.io/badge/Lua-0d0d0d?style=flat-square&logo=lua&logoColor=ededed)
 
 <sub>tools</sub>
